@@ -62,11 +62,11 @@ dependencies {
 
     runtimeOnly("ch.qos.logback:logback-classic")
 
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.0'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.1'
     implementation 'com.google.code.gson:gson:2.15.0'
     implementation 'net.java.dev.jna:jna:5.19.1'
     implementation 'com.goterl:lazysodium-java:5.2.0'
-    implementation 'org.apache.groovy:groovy-json:5.1.4'
+    implementation 'org.apache.groovy:groovy-json'
 
     testImplementation 'com.trevorism:test-result-events:0.3.0'
     acceptanceImplementation 'io.cucumber:cucumber-groovy:6.10.4'
