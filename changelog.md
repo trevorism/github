@@ -1,3 +1,9 @@
+## 1.6.0
+
+Use micronaut-utility-beans 3.0.2 and secure-http-utils 3.4.0: an app token is fetched once per process, shared by
+concurrent callers, and refreshed a minute before it expires, so the fan-out to downstream services and the acceptance
+suite stop minting a token per call.
+
 ## 1.5.0
 
 Each instance accepts up to 50 concurrent requests, up from App Engine's default of 10, so the fan-out from a dashboard
