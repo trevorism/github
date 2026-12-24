@@ -1,3 +1,8 @@
+## 1.5.0
+
+Each instance accepts up to 50 concurrent requests, up from App Engine's default of 10, so the fan-out from a dashboard
+load stays on the running instance instead of starting new ones.
+
 ## 1.4.0
 
 Upgrade to Micronaut platform 5.2.11 and Gradle 9.9.4, and run controllers on virtual threads

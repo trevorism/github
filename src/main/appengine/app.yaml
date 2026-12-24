@@ -1,6 +1,8 @@
 runtime: java25
 service: github
 entrypoint: java -jar github-all.jar
+automatic_scaling:
+  max_concurrent_requests: 50
 handlers:
   - url: /.*
     secure: always
